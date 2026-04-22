@@ -1,0 +1,4023 @@
+[
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_10",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_11",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_12",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_2",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_3",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_4",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_5",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_6",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_7",
+    "classification": {
+      "a": "3d scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_8",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/1/figure_9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/78e75c8159892cae9b359d695a0328a844cd2316a6ad19e6aacba07a15b57e5f",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_1",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_10",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_11",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_12",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_13",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_14",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_15",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_16",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_17",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_19",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_2",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_3",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_4",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_5",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_6",
+    "classification": {
+      "a": "spectra chart",
+      "b": "stacked spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_7",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "apparatus diagram",
+      "c": "apparatus diagram",
+      "d": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_8",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/10/fig_9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/15/fig_1",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/15/fig_2",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/15/fig_3",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/15/fig_4",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig1",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig2",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig_3",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig_4",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig_5",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig_6",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/19/fig_7",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_1",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_2",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_3",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_4",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_5",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_6",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_7",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_8",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/20/fig_9",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig4",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_1",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_10",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_2",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_3",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_5",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_6",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_7",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_8",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/21/fig_9",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/17b9b95dff68df0574279dda7c6d995da22e32b90f6e350c5910937861c4b996",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_1",
+    "classification": {
+      "a": "line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_10",
+    "classification": {
+      "a": "line chart",
+      "b": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_2",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_3",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_5",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_6",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_7",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_8",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/23/figure_9",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_2",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_3",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_5",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_6",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_7",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_8",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/24/figure_9",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/0d619d4b2e66f983e387503b137a3a021737824030560f6eefa59784c84a2c25",
+    "classification": {
+      "a": "3d scatter plot",
+      "b": "3d scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_10",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_11",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_12",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_2",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_3",
+    "classification": {
+      "a": "spectra chart",
+      "b": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_4",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_5",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_7",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_8",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/3/figure_9",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_1",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_10",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_12",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_2",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_3",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_4",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_8",
+    "classification": {
+      "a": "spectra chart",
+      "b": "multi spectra chart",
+      "c": "image panel",
+      "d": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/39/fig_9",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_1",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_2",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_3",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_4",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_5",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_6",
+    "classification": {
+      "a": "heatmap",
+      "b": "heatmap",
+      "c": "image panel",
+      "d": "image panel",
+      "e": "image panel",
+      "f": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/48/fig_7",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_10",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_11",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_5",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_6",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_7",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_8",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/51/fig_9",
+    "classification": {
+      "a": "band diagram",
+      "b": "band diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/56/figure_1",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/56/figure_2",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/56/figure_3",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/56/figure_4",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/56/figure_5",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig2",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_3",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_4",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_5",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_6",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_7",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_8",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/6/fig_9",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/a8dbd6fd768f58b83ec9c7d3ebad5595d89b75b4e61560985c2c7898c169f079",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_1",
+    "classification": {
+      "a": "process flow diagram",
+      "b": "conceptual diagram",
+      "c": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_2",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_3",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_5",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_6",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/61/figure_7",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_1",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_2",
+    "classification": {
+      "a": "spectra chart",
+      "b": "spectra chart",
+      "c": "spectra chart",
+      "d": "spectra chart",
+      "e": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_3",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_5",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_6",
+    "classification": {
+      "a": "scatter plot",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_7",
+    "classification": {
+      "a": "spectra chart",
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/62/fig_8",
+    "classification": {
+      "a": "spectra chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/65/fig_1",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/65/fig_2",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multi-axis chart",
+      "c": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/65/fig_3",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG10",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG11",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "conceptual diagram",
+      "c": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG12",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "conceptual diagram",
+      "c": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG2_a",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG2_b",
+    "classification": {
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG2_c",
+    "classification": {
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG2_d",
+    "classification": {
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG3_a",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG3_b",
+    "classification": {
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG4_a",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG4_b",
+    "classification": {
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG5_a",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG5_b",
+    "classification": {
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG6_a",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG6_b",
+    "classification": {
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG7_a",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG7_b",
+    "classification": {
+      "b": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG7_c",
+    "classification": {
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG7_d",
+    "classification": {
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG8_a",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG8_b",
+    "classification": {
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/experimental-usecase/67/FIG9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/e6eb42b61a9a425fd89fcaed18cf0d52d43111bb10eeb9c946ace0365ef01ef9",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_10",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_12",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_13",
+    "classification": {
+      "a": "reaction energy profile diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_14",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_15",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_16",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_2",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_3",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_4",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_5",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_6",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_7",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_8",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/1/figure_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/14/fig_1",
+    "classification": {
+      "a": "reaction energy profile diagram",
+      "b": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/14/fig_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/14/fig_3",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_10",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_2",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_3",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_4",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_5",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_6",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_7",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_8",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/16/figure_9",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_1",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_10",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_11",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_12",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_13",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_14",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_15",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_16",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_3",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_4",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_5",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_6",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_7",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_8",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/18/fig_9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/9175e11f30b3092758947bdf3aa32cd77f985f28f01e6a235760a45ca776fe97",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_1",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "process flow diagram",
+      "c": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_10",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "heatmap",
+      "c": "heatmap",
+      "d": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_2",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_3",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_5",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_6",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_7",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/20/fig_8",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/21/fig_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "g": "molecular structure diagram",
+      "h": "molecular structure diagram",
+      "i": "molecular structure diagram",
+      "j": "molecular structure diagram",
+      "k": "molecular structure diagram",
+      "l": "molecular structure diagram",
+      "m": "molecular structure diagram",
+      "n": "molecular structure diagram",
+      "o": "molecular structure diagram",
+      "p": "molecular structure diagram",
+      "q": "molecular structure diagram",
+      "r": "molecular structure diagram",
+      "s": "molecular structure diagram",
+      "t": "molecular structure diagram",
+      "u": "molecular structure diagram",
+      "v": "molecular structure diagram",
+      "w": "molecular structure diagram",
+      "x": "molecular structure diagram",
+      "y": "molecular structure diagram",
+      "z": "molecular structure diagram",
+      "aa": "molecular structure diagram",
+      "bb": "molecular structure diagram",
+      "cc": "molecular structure diagram",
+      "dd": "molecular structure diagram",
+      "ee": "molecular structure diagram",
+      "ff": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/22/figure_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "conceptual diagram",
+      "f": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/22/figure_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/22/figure_3",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/22/figure_4",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "multiple line chart",
+      "c": "bar chart",
+      "d": "conceptual diagram",
+      "e": "multiple line chart",
+      "f": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/22/figure_5",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "bar chart",
+      "c": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_2",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_3",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_5",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_6",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple scatter plot",
+      "c": "multi-axis chart",
+      "d": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_7",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/3/fig_8",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/9ea421572681260b6763db0029a2b2c35c7952a0f2020dffa5d1beb015936afc",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_1",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_2",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "image panel",
+      "e": "heatmap",
+      "f": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_3",
+    "classification": {
+      "a": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_4",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "stacked spectra chart",
+      "c": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_5",
+    "classification": {
+      "a": "grouped bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_6",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_7",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/33/figure_8",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_1",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_10",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart",
+      "e": "multi spectra chart",
+      "f": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_11",
+    "classification": {
+      "a": "band diagram",
+      "b": "band diagram",
+      "c": "band diagram",
+      "d": "band diagram",
+      "e": "band diagram",
+      "f": "band diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_12",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_2",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_3",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple line chart",
+      "c": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_4",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_5",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "image panel",
+      "e": "image panel",
+      "f": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_6",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_7",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_8",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/34/figure_9",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_1",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_3",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_4",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_5",
+    "classification": {
+      "a": "line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/37/fig_6",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig4",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "multiple line chart",
+      "c": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_1",
+    "classification": {
+      "a": "apparatus diagram",
+      "b": "conceptual diagram",
+      "c": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_2",
+    "classification": {
+      "a": "phase diagram",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_3",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_5",
+    "classification": {
+      "a": "line chart",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_6",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/40/fig_7",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig1",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_10",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_11",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "g": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "g": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_3",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_4",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "g": "molecular structure diagram",
+      "h": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_5",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_6",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_7",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "g": "molecular structure diagram",
+      "h": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_8",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart",
+      "e": "multiple line chart",
+      "f": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/41/fig_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/46/fig1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/46/fig_2",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/46/fig_3",
+    "classification": {
+      "a": "reaction energy profile diagram",
+      "b": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/46/fig_4",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/46/fig_5",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_10",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "conceptual diagram",
+      "d": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_3",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_4",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_5",
+    "classification": {
+      "a": "periodic table map"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_6",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_7",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_8",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/47/figure_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_1",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_2",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_3",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_4",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_5",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_6",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_7",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/51/fig_8",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_1",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_10",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_11",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_12",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_3",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_4",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_5",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_6",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_7",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_8",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-deposition/simulation-usecase/7/figure_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/19bfc346b255b3a12f45595eb85f2739bbe244255663e6cbd2b1a7f2dff5da9a",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/4a058218120a769b3ad915dc1273c5d615aa9628e0975eb1b8445f403f7d782c",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/4a7121f60329bdd898b2e346b834dc50f6fb1985e78d353eeb516499566440df",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/566b779c2965040fe309d50b309e5840909d6b198b65d7cb4f5ebcf5747a65cc",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/95f587058949aa3ccee2e23f78a3ff8af30f886313a1780fcaea0b6bdbb62931",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_2",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_3",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_4",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_5",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_7",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/1/figure_8",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/12/fig2",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/12/fig_1",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/12/fig_3",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/12/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/12/fig_5",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_1",
+    "classification": {
+      "a": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_3",
+    "classification": {
+      "a": "phase diagram",
+      "b": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_4",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_5",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_6",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_7",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/18/fig_8",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/2ab6d9ea5f683368cca09771bd0bd59fdf5868c7fdd52d07eb7ab61ab31ad5bf",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_1",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_10",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_11",
+    "classification": {
+      "a": "spectra chart",
+      "b": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_12",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_13",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_14",
+    "classification": {
+      "a": "grouped bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_2",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_3",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_4",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_5",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_6",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_7",
+    "classification": {
+      "a": "spectra chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_8",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/20/figure_9",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/36d51786c634f31a43a7df7d794ccd77ac03e8f8ed581d6cf1e61c63269b5f7f",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_1",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_10",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_11",
+    "classification": {
+      "a": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_12",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_13",
+    "classification": {
+      "a": "heatmap",
+      "b": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_14",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_2",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_3",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_6",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_7",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_8",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/21/fig_9",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/84ec0afa1681d61dad16457f11e33680c3ceb0560ff64acb7baa4f5a6cea16ef",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/f0620e7ba6ebd825cf4c00630f1afabb30001aee49622b4c69dc720e3f189d35",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme",
+      "c": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_10",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_11",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_12",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_13",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_14",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_15",
+    "classification": {
+      "a": "line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_16",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_17",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_2",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_3",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_4",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_5",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_6",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_8",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/25/figure_9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/27/fig_1",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/27/fig_2",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/27/fig_3",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/27/fig_4",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/3/3867828aabdcebeb2d14ad2a2fb95a1a072eb6ee61ceaf985a0a438c2fdc01d5",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/3/figure_1",
+    "classification": {
+      "a": "process flow diagram",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "spectra chart",
+      "e": "spectra chart",
+      "f": "image panel",
+      "g": "image panel",
+      "h": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/3/figure_2",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/3/figure_3",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart",
+      "e": "multi spectra chart",
+      "f": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/3/figure_4",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "stacked spectra chart",
+      "c": "multiple line chart",
+      "d": "multi-axis chart",
+      "e": "stacked spectra chart",
+      "f": "multi spectra chart",
+      "g": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_1",
+    "classification": {
+      "a": "process timing diagram",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_2",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_3",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_4",
+    "classification": {
+      "a": "stacked spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart",
+      "e": "grouped bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_5",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/31/fig_6",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_2",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "multiple line chart",
+      "d": "line chart",
+      "e": "multiple line chart",
+      "f": "multiple line chart",
+      "g": "multiple line chart",
+      "h": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_3",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot",
+      "e": "multiple scatter plot",
+      "f": "multiple scatter plot",
+      "g": "multiple scatter plot",
+      "h": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_4",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "multiple line chart",
+      "d": "multiple line chart",
+      "e": "multiple line chart",
+      "f": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_5",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_6",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_7",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_8",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple line chart",
+      "c": "multiple scatter plot",
+      "d": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/35/fig_9",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_10",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "image panel",
+      "d": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_2",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple scatter plot",
+      "c": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_3",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_4",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_5",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_7",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_8",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/37/fig_9",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_1",
+    "classification": {
+      "a": "process timing diagram",
+      "b": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_2",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart",
+      "d": "multiple scatter plot",
+      "e": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_3",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_5",
+    "classification": {
+      "a": "multi-axis chart",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_6",
+    "classification": {
+      "a": "unknown",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/41/fig_7",
+    "classification": {
+      "a": "grouped bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/44/fig_1",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/44/fig_2",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/44/fig_3",
+    "classification": {
+      "a": "line chart",
+      "b": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/44/fig_4",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/44/fig_5",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG1",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG10",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG11",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel",
+      "c": "heatmap",
+      "d": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_a",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_b",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_c",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_d",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_e",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG12_f",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG13_a",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG13_b",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG14",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG2",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG3",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG4_a",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG4_b",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG5_a",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG5_b",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG6",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG7",
+    "classification": {
+      "a": "stacked spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG8_a",
+    "classification": {
+      "a": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG8_b_c",
+    "classification": {
+      "a": "image panel",
+      "b": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/experimental-usecase/47/FIG9",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/2bb1b8b089e23dcdad71089750c800df825e033193b4e23369dd76e74f948c0a",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_2",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_3",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_4",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_5",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_6",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_7",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/10/figure_8",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/4547e83349e7a9a1caf5fbbebd8da3978ec45a7a4a981e4142a90de337b8fc18",
+    "classification": {
+      "a": "line chart",
+      "b": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/538f430c664805721e436d2436803b1712d3747d91728885c13fa415252c98a7",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/9583e752bfcd62ec9f2a41b96837cb7c6d0f1ac31bdfb420e1487bf6954cbf86",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/bab33ac6df6108abed34da44122aef20e0ca779868fbf1b12fc7a1851c078850",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/caaec1bed07e19806910baf7c50bd9bbccede0b96bb8412e3edcb996031c89bd",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/f15f209f2d385c0b325b181192c48ae716e73fcf75a8c14d4bd8538703ffdfce",
+    "classification": {
+      "a": "3d scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/f29fb0936e8517e60638237bcc9fde1e5c001e80bfc85cf97feddcf84eb574c3",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig2",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_1",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_3",
+    "classification": {
+      "a": "heatmap",
+      "b": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_5",
+    "classification": {
+      "a": "line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_6",
+    "classification": {
+      "a": "3d scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_8",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "scatter plot",
+      "c": "multiple scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/11/fig_9",
+    "classification": {
+      "a": "contour heatmap",
+      "b": "stacked bar chart",
+      "c": "contour heatmap",
+      "d": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/b01c668bb4cbed53b46e7d3ca622f0663986e1d068c2dfc6f6d9d56e5415f07b",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_1",
+    "classification": {
+      "a": "process flow diagram",
+      "b": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_10",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_2",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_3",
+    "classification": {
+      "a": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_4",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "reaction energy profile diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_5",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_6",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "reaction scheme",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_7",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram",
+      "g": "molecular structure diagram",
+      "h": "molecular structure diagram",
+      "i": "molecular structure diagram",
+      "j": "molecular structure diagram",
+      "k": "molecular structure diagram",
+      "l": "molecular structure diagram",
+      "m": "molecular structure diagram",
+      "n": "molecular structure diagram",
+      "o": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_8",
+    "classification": {
+      "a": "multiple scatter plot",
+      "b": "multiple scatter plot",
+      "c": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/12/figure_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/14/fig5",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "conceptual diagram",
+      "c": "conceptual diagram",
+      "d": "multi spectra chart",
+      "e": "multi spectra chart",
+      "f": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/14/fig_1",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/14/fig_2",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/14/fig_3",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/14/fig_4",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart",
+      "c": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig7",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_1",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_2",
+    "classification": {
+      "a": "grouped bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_3",
+    "classification": {
+      "a": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_5",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_6",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram",
+      "f": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_8",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/18/fig_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_1",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "conceptual diagram",
+      "c": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_2",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_3",
+    "classification": {
+      "a": "periodic table map"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_4",
+    "classification": {
+      "a": "line chart",
+      "b": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_5",
+    "classification": {
+      "a": "conceptual diagram",
+      "b": "conceptual diagram",
+      "c": "image panel",
+      "d": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_6",
+    "classification": {
+      "a": "multiple scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/21/figure_7",
+    "classification": {
+      "a": "image panel",
+      "b": "image panel"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/3861bcc5c373a41a69c8ba165bd7d244d783d2e0c9e4bf86e23d0c9570f54628",
+    "classification": {
+      "a": "reaction scheme",
+      "b": "conceptual diagram",
+      "c": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/9d78597edd0c414a5065483cb2847f22761f74c1aeac4ac61cc7b0f77e965fd0",
+    "classification": {
+      "c": "phase diagram",
+      "d": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_1",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_10",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_11",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_12",
+    "classification": {
+      "a": "scatter plot",
+      "b": "scatter plot",
+      "c": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_13",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_14",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_15",
+    "classification": {
+      "a": "scatter plot",
+      "b": "multiple scatter plot",
+      "c": "scatter plot",
+      "d": "scatter plot"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_2",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_3",
+    "classification": {
+      "a": "phase diagram",
+      "b": "phase diagram",
+      "c": "phase diagram",
+      "d": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_5",
+    "classification": {
+      "a": "phase diagram",
+      "b": "phase diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_6",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_7",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_8",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/25/figure_9",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram",
+      "d": "molecular structure diagram",
+      "e": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig11",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig12",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig8",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig9",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_1",
+    "classification": {
+      "a": "molecular structure diagram",
+      "b": "molecular structure diagram",
+      "c": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_10",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_13",
+    "classification": {
+      "a": "heatmap",
+      "b": "heatmap",
+      "c": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_14",
+    "classification": {
+      "a": "heatmap",
+      "b": "heatmap",
+      "c": "heatmap",
+      "d": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_2",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_3",
+    "classification": {
+      "a": "multi spectra chart",
+      "b": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_4",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_5",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_6",
+    "classification": {
+      "a": "multi-axis chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/28/fig_7",
+    "classification": {
+      "a": "multi spectra chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/04961dd67c8a719f41a4bdbc44ee1c49b3357525fdfa15b93e9df870f3b868cc",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/192bb9ae4326c7da9fddab833eb94589955ea0c86b9af9bb28e5db6af0677449",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/2d6ab73da07b7b6bbf9a4fc1ae8384de54332a287fa24f422745afeb7863d9c9",
+    "classification": {
+      "b": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/8496c3174603c4d537eeb2bd96046a6ed7c4707e4f0a52088a5876039bf59733",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/8607573f81baedd4df529ad3c7366f2a052ccbf20c1234c4624e7d119b4cf3ce",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/914be4f0e9d4d0d3dfebb73a8c50064cefab93d602eebb6d6353417eb27afa8c",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/ac99266dacf1d4e2931e93ab68af6c1b11c0246b57fa839c8e6387242bd3ec29",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/beda8ab9ce95434954a012013d7485948ee341f590c89ef8b815d35b72f89254",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/c591785cc8731d91e2e3099dcdbb4c8894fab2f514bc5881d0060ecb78b0e9a1",
+    "classification": {
+      "a": "contour heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/c96a5d146b2cea20f9cb7e1ccc44d625f87d3773c5b838f7e98fbe8484a40041",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/dbf6d7327e6a2ccf2fdd7a2ca92f53c15d845586892393b10ca6af8bd9f89d0c",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/def461cf6c04a724419ce5334587e87c371ce72c124ef5a8a95568f9fcda168c",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/e099de4567b39ebac66fe519c6808b2a1c75e4240d4c9af1e27e018ab582608f",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_1",
+    "classification": {
+      "a": "apparatus diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_10",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_11",
+    "classification": {
+      "c": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_12",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "multiple line chart",
+      "d": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_13",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "multiple line chart",
+      "d": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_14",
+    "classification": {
+      "a": "bar chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_15",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "multiple line chart",
+      "c": "multiple line chart",
+      "d": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_2",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_3",
+    "classification": {
+      "a": "molecular structure diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_4",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_5",
+    "classification": {
+      "a": "workflow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_6",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_7",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_8",
+    "classification": {
+      "a": "heatmap"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/34/fig_9",
+    "classification": {
+      "a": "process flow diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/5df46ecd78fb58ba7811704a7b8b077622b705ee48a6af9e1a864efeb9785ead",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/fig_1",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/fig_2",
+    "classification": {
+      "a": "reaction scheme"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/fig_3",
+    "classification": {
+      "a": "conceptual diagram"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/fig_4",
+    "classification": {
+      "a": "multiple line chart"
+    }
+  },
+  {
+    "sample_id": "atomic-layer-etching/simulation-usecase/7/fig_6",
+    "classification": {
+      "a": "multiple line chart",
+      "b": "contour heatmap"
+    }
+  }
+]
